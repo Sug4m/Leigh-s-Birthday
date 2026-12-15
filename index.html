@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy 21st Birthday</title>
+<meta name="claude:search" content="A birthday website for Leigh set under a night sky. It opens with a moon and twinkling stars, plays music, grows white lilies, reveals a typed love letter in an envelope, and shows a swipeable gallery of polaroid photos. Similar to a digital birthday card or scrapbook.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Caveat:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+<canvas id="stars" aria-hidden="true"></canvas>
+<button id="music" aria-label="Play o pause ang music">♪</button>
+<audio id="song" loop preload="auto"></audio>
+
+<div id="intro">
+  <div class="moon"></div>
+  <h1>Hi <i>Leigh</i></h1>
+  <p class="sub">May unting inihanda lang ako for you.</p>
+  <button class="open" id="begin">Tap this Button</button>
+</div>
+
+<section id="hero">
+  <h1>Happy 21st Birthday,<br><i>Leigh</i></h1>
+  <p class="sub">This is a special day for you.</p>
+  <div class="lilies" id="heroLilies"></div>
+</section>
+
+<section id="letter">
+  <h2>May sulat para sa’yo</h2>
+  <button class="env" id="env" aria-label="Buksan ang sulat">
+    <span class="back"></span><span class="front"></span><span class="flap"></span><span class="seal"></span>
+  </button>
+  <p class="hint" id="hint">Tap the envelope</p>
+  <div id="paper"><div id="typed"></div></div>
+</section>
+
+<section id="photos">
+  <h2>The Birthday Girl</h2>
+  <div class="rail" id="rail"></div>
+  <p class="hint">Sige maganda ka na. Pagbigyan kita.</p>
+</section>
+
+<section id="end">
+  <svg class="cake" viewBox="0 0 200 190" role="img" aria-label="Pink birthday cake na may tatlong kandila"><ellipse cx="100" cy="177" rx="92" ry="9" fill="#e8dcc4"/><rect x="30" y="112" width="140" height="64" rx="10" fill="#f08fb0"/><path d="M30 120Q30 108 42 108H158Q170 108 170 120V126Q170 132 163 132Q156 132 156 126Q156 140 148 140Q140 140 140 128Q140 134 132 134Q124 134 124 126Q124 136 116 136Q108 136 108 126Q108 132 100 132Q92 132 92 126Q92 140 84 140Q76 140 76 128Q76 134 68 134Q60 134 60 126Q60 138 52 138Q44 138 44 126Q44 132 37 132Q30 132 30 126Z" fill="#fff0f5"/><rect x="55" y="70" width="90" height="42" rx="9" fill="#f7b3c8"/><path d="M55 78Q55 66 67 66H133Q145 66 145 78V82Q145 88 139 88Q133 88 133 82Q133 94 125 94Q117 94 117 84Q117 90 109 90Q101 90 101 82Q101 92 93 92Q85 92 85 82Q85 88 78 88Q71 88 71 82Q71 90 63 90Q55 90 55 84Z" fill="#fff0f5"/><g fill="#ffd36b"><circle cx="48" cy="152" r="3"/><circle cx="72" cy="160" r="3"/><circle cx="100" cy="152" r="3"/><circle cx="128" cy="161" r="3"/><circle cx="152" cy="152" r="3"/></g><g fill="#fbf3e6"><circle cx="60" cy="162" r="2.6"/><circle cx="86" cy="156" r="2.6"/><circle cx="116" cy="158" r="2.6"/><circle cx="140" cy="156" r="2.6"/></g><g><rect x="74" y="40" width="8" height="28" rx="2" fill="#fbf3e6"/><rect x="96" y="36" width="8" height="32" rx="2" fill="#cdbfe6"/><rect x="118" y="40" width="8" height="28" rx="2" fill="#fbf3e6"/></g><g class="flames"><circle cx="78" cy="30" r="14" fill="#ffd36b" opacity=".18"/><circle cx="100" cy="26" r="14" fill="#ffd36b" opacity=".18"/><circle cx="122" cy="30" r="14" fill="#ffd36b" opacity=".18"/><path class="fl" d="M78 18C85 28 84 38 78 38C72 38 71 28 78 18Z" fill="#ffd36b"/><path class="fl" style="animation-delay:.3s" d="M100 14C107 24 106 34 100 34C94 34 93 24 100 14Z" fill="#ffd36b"/><path class="fl" style="animation-delay:.6s" d="M122 18C129 28 128 38 122 38C116 38 115 28 122 18Z" fill="#ffd36b"/></g></svg>
+  <p class="big">Happy 21st Birthday and more birthday to come sayo.</p>
+  <p class="sub" style="margin-top:14px">Tanda mo na.</p>
+  <div class="lilies" id="endLilies"></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
